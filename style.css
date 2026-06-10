@@ -1,0 +1,141 @@
+/* Configurações Gerais da Página */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    background-color: #0d1b2a; /* Azul escuro clássico do Superman */
+    color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Menu Superior */
+.menu {
+    background-color: #021224; /* Azul ainda mais escuro para o menu */
+    width: 100%;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 3px solid #e60000; /* Linha vermelha divisória */
+}
+
+.link {
+    color: #f7b731; /* Amarelo ouro para destacar os links */
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 15px;
+    font-size: 18px;
+    transition: color 0.3s;
+}
+
+.link:hover {
+    color: #ffffff; /* Muda para branco ao passar o mouse */
+}
+
+/* Títulos de Separação (Heróis e Vilões) */
+.secao-titulo {
+    color: #f7b731; /* Amarelo clássico para destacar as seções */
+    font-size: 32px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin: 50px auto 10px auto; /* Centraliza o bloco na página */
+    text-align: center;
+    border-bottom: 3px solid #e60000; /* Linha vermelha abaixo do título */
+    padding-bottom: 8px;
+    width: fit-content;
+    padding-left: 20px;  
+    padding-right: 20px; 
+}
+
+/* MUDANÇA: Vitrine de Cards atualizada para CSS GRID */
+.vitrine {
+    display: grid; /* Ativa o CSS Grid para controle absoluto das colunas */
+    /* Cria colunas responsivas: mínimo 300px, distribuindo o espaço restante igualmente */
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); 
+    gap: 30px; /* Espaço ideal entre os cards (linhas e colunas) */
+    padding: 20px 40px 40px 40px;
+    max-width: 1400px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+/* Card do Personagem (Herói ou Vilão) */
+.heroi {
+    background-color: #1b263b; /* Fundo do card em azul médio */
+    border: 4px solid #e60000; /* Borda vermelha marcante */
+    border-radius: 12px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0px 0px 20px rgba(230, 0, 0, 0.4); /* Brilho vermelho sutil */
+    
+    /* MANTIDO FLEXBOX INTERNO: Empurra o botão sempre para o rodapé */
+    display: flex;
+    flex-direction: column;
+}
+
+.heroi img {
+    width: 100%;
+    height: 350px;
+    object-fit: contain; /* Mantém a proporção exata da arte sem distorcer */
+    border-bottom: 2px solid #e60000;
+    padding-bottom: 15px;
+    flex-shrink: 0; /* Impede a imagem de achatar */
+}
+
+.heroi h2 {
+    color: #f7b731; /* Nomes em amarelo */
+    margin: 15px 0;
+    font-size: 26px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    flex-shrink: 0;
+}
+
+.heroi p {
+    font-size: 14px;
+    line-height: 1.5;
+    color: #e0e1dd;
+    margin-bottom: 25px; /* Espaço controlado antes do botão */
+}
+
+/* Botão Ver Poderes */
+.heroi button {
+    background-color: #e60000; /* Botão vermelho */
+    color: #ffffff;
+    border: 2px solid #f7b731; /* Borda amarela */
+    padding: 12px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+    width: 100%;
+    transition: all 0.3s;
+    
+    margin-top: auto; /* Alinha todos os botões horizontalmente no final do card */
+    flex-shrink: 0;
+}
+
+.heroi button:hover {
+    background-color: #f7b731; /* Inverte as cores ao passar o mouse */
+    color: #0d1b2a;
+    border-color: #e60000;
+}
+
+/* Customização geral das listas ocultas de poderes */
+.heroi ul {
+    width: 100%;
+    margin-top: 15px;
+}
+
+.heroi ul li {
+    color: #f7b731; /* Itens da lista em amarelo */
+    margin-bottom: 8px;
+    font-weight: bold;
+    font-size: 15px;
+    list-style-type: square; /* Marcador quadrado combinando com o tema geométrico */
+}
